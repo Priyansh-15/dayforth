@@ -6,7 +6,23 @@ Dayforth is a personal planner for days that change. It’s designed to remember
 
 [Product blueprint](docs/BLUEPRINT.md) · [Release plan](docs/ROADMAP.md)
 
-> **Design preview** · The scheduling example below uses sample data. The planner, reminders and conversational assistant are planned features. There’s no installable release yet.
+**Working today** · A small scheduling engine that redistributes one activity when the day changes. The app, reminders and conversational assistant are planned.
+
+![Placing 45 minutes tonight and 30 on Saturday fits the full goal. Taking the full hour tonight leaves 15 minutes unplaced.](allocation.svg)
+
+## Run the scheduling example
+
+With Python 3.10+ and no dependencies, run the following from the repository root.
+
+```sh
+python3 planner.py
+python3 planner.py --target 75 --windows 60 30
+python3 -m unittest -v
+```
+
+Try the case a greedy planner misses. You need 75 minutes, have windows of 60 and 30 minutes, and need at least 30 minutes per session. Taking the full hour strands 15 minutes. [The planner](planner.py) chooses **45 + 30** and fits all the work.
+
+The [dynamic program](ALGORITHM.md) maximizes minutes placed, then prefers earlier windows. Add `--single` for indivisible work or change `--minimum` to adjust the smallest useful session. It takes already-free, disjoint windows as input. Calendar conflicts and multiple competing tasks are future work. [The tests](test_planner.py) compare its decisions against exhaustive search over 1,250 small cases.
 
 ## Why I’m building it
 
@@ -17,6 +33,8 @@ I want to capture a thought once and get back to what I was doing. Later, I want
 ## What happens when work runs late?
 
 I’ve set aside two hours for graph algorithms on Wednesday. Dinner and family time start at 8:30 pm. A useful study session takes at least 30 minutes.
+
+A conversation I want the finished app to support follows.
 
 > **Me** — I’m free at 7:30 tonight. Keep dinner and family time as planned.
 >
@@ -46,4 +64,4 @@ The [first milestone](docs/ROADMAP.md) is small enough to try on a real workday.
 
 I’ll compare rebuilding a plan from scratch with repairing just the affected blocks. Both approaches must respect protected time and account for every minute. The comparison will track missed work, unrelated blocks moved and time to replan.
 
-The [worked example](docs/BLUEPRINT.md) defines expected outcomes. I’ll add a reproducible test, the trade-offs and measured results as the implementation matures.
+The [worked example](docs/BLUEPRINT.md) defines expected outcomes. The first five cases run in the test suite. The comparison between full and partial replanning is still ahead.

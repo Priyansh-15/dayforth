@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="310" viewBox="0 0 1080 310" role="img">
+<title>Placing 45 minutes tonight leaves a viable 30-minute session on Saturday. A greedy choice strands 15 minutes.</title>
+<rect x="0" y="0" width="1080" height="310" rx="16" fill="#0E1726"/>
+<rect x="34" y="28" width="9" height="23" rx="3" fill="#65E4BF"/>
+<text x="57" y="47" font-family="Inter,Arial,sans-serif" font-size="18" fill="#65E4BF" font-weight="700" text-anchor="start">STUDY PLAN    /    75 MINUTES LEFT</text>
+<text x="1044" y="47" font-family="ui-monospace,Consolas,monospace" font-size="18" fill="#9EADC4" font-weight="400" text-anchor="end">Minimum session   30 min</text>
+<path d="M34 74 L1046 74" stroke="#35465F" stroke-width="2" fill="none" />
+<text x="275" y="114" font-family="Inter,Arial,sans-serif" font-size="18" fill="#9EADC4" font-weight="700" text-anchor="start">Tonight   /   60 min</text>
+<text x="680" y="114" font-family="Inter,Arial,sans-serif" font-size="18" fill="#9EADC4" font-weight="700" text-anchor="start">Saturday   /   30 min</text>
+<text x="1040" y="114" font-family="Inter,Arial,sans-serif" font-size="18" fill="#9EADC4" font-weight="700" text-anchor="end">Unplaced</text>
+<text x="36" y="169" font-family="Inter,Arial,sans-serif" font-size="24" fill="#F5F8FF" font-weight="700" text-anchor="start">Fill first</text>
+<rect x="275" y="137" width="360" height="48" rx="6" fill="#182639"/>
+<rect x="680" y="137" width="180" height="48" rx="6" fill="#182639"/>
+<rect x="275" y="137" width="360" height="48" rx="6" fill="#FFD282"/>
+<text x="455" y="168" font-family="Inter,Arial,sans-serif" font-size="21" fill="#0E1726" font-weight="700" text-anchor="middle">60 min</text>
+<text x="1040" y="169" font-family="Inter,Arial,sans-serif" font-size="23" fill="#FFD282" font-weight="700" text-anchor="end">15 min</text>
+<text x="770" y="168" font-family="Inter,Arial,sans-serif" font-size="18" fill="#9EADC4" font-weight="400" text-anchor="middle">Unused</text>
+<text x="36" y="250" font-family="Inter,Arial,sans-serif" font-size="24" fill="#F5F8FF" font-weight="700" text-anchor="start">Dayforth</text>
+<rect x="275" y="218" width="360" height="48" rx="6" fill="#182639"/>
+<rect x="680" y="218" width="180" height="48" rx="6" fill="#182639"/>
+<rect x="275" y="218" width="270" height="48" rx="6" fill="#65E4BF"/>
+<text x="410" y="249" font-family="Inter,Arial,sans-serif" font-size="21" fill="#0E1726" font-weight="700" text-anchor="middle">45 min</text>
+<text x="1040" y="250" font-family="Inter,Arial,sans-serif" font-size="23" fill="#65E4BF" font-weight="700" text-anchor="end">0 min</text>
+<rect x="680" y="218" width="180" height="48" rx="6" fill="#65E4BF"/>
+<text x="770" y="249" font-family="Inter,Arial,sans-serif" font-size="21" fill="#0E1726" font-weight="700" text-anchor="middle">30 min</text>
+</svg>
