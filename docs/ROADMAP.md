@@ -2,7 +2,7 @@
 
 [README](../README.md) · [Product blueprint](BLUEPRINT.md)
 
-**Current stage** — Design review. No release has shipped. The interactive preview illustrates one scheduling rule. The steps below are proposed work.
+**Current stage** — The [command-line planner](../planner.py) allocates one activity across free windows. The [tests](../test_planner.py) cover all five worked schedules and compare 1,250 small inputs against exhaustive search. The app, reminders and multi-activity planning are upcoming.
 
 **Definition of done** — I can depend on the planner in my own routine, explain its trade-offs and let another engineer reproduce the important behavior with sample data. A public service is optional.
 
