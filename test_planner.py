@@ -47,3 +47,12 @@ class PlannerTest(unittest.TestCase):
         self.assertEqual(allocate(90, [60, 60]), ((60, 30), 0))
         self.assertEqual(allocate(90, [80, 60]), ((60, 30), 0))
         self.assertEqual(allocate(80, [60, 90]), ((50, 30), 0))
+
+    def test_a_short_window_cannot_displace_an_existing_plan(self):
+        for goal in (30, 75, 90, 135):
+            with self.subTest(goal=goal):
+                blocks, gap = allocate(goal, [60, 30])
+                updated, left = allocate(goal, [60, 15, 30])
+                self.assertEqual(updated, (blocks[0], 0, blocks[1]))
+                self.assertEqual(left, gap)
+                self.assertEqual(sum(updated) + left, goal)

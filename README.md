@@ -1,10 +1,14 @@
 # Dayforth
 
+[![Dayforth checks](https://github.com/Priyansh-15/dayforth/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/Priyansh-15/dayforth/actions/workflows/test.yml)
+
+[Start here](START_HERE.md) · [Architecture](ARCHITECTURE.md) · [Roadmap](docs/ROADMAP.md) · [Contributing](CONTRIBUTING.md)
+
 **Tell it once. Know what to do next.**
 
 Dayforth is a personal planner for days that change. It’s designed to remember a task, remind you when it matters and suggest what still fits when work runs late.
 
-[Product blueprint](docs/BLUEPRINT.md) · [Release plan](docs/ROADMAP.md)
+[Product blueprint](docs/BLUEPRINT.md) · [Save a thought and recover it after reload](START_HERE.md)
 
 **Working today** · A small scheduling engine that redistributes one activity when the day changes. The app, reminders and conversational assistant are planned.
 
